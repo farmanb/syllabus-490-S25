@@ -1,5 +1,5 @@
-
-<section xml:id="policies" xmlns:xi="http://www.w3.org/2001/XInclude">
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="policies" label="policies" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Course Policies and Procedures</title>
   <introduction>
     <p>
@@ -10,6 +10,7 @@
   
 <xi:include href="./textbook.ptx"/>  
 <xi:include href="./attendance.ptx"/>
+<xi:include href="./behavior.ptx"/>
 <xi:include href="./late.ptx"/>
 <xi:include href="./make-up.ptx"/>
 <xi:include href="./honor_code.ptx"/>

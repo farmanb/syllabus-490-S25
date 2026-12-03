@@ -1,23 +1,205 @@
 <?xml version="1.0" encoding="utf-8"?>
-<section xml:id="schedule" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="schedule" label="schedule">
   <title>Schedule</title>
-  <!-- Lean -->
-  <xi:include href="week01.ptx"/>
-  <xi:include href="week02.ptx"/>
-  <xi:include href="week03.ptx"/>
-  <xi:include href="week04.ptx"/>
-  <xi:include href="week05.ptx"/>
-  <xi:include href="week06.ptx"/>
-  <xi:include href="week07.ptx"/>
-  <xi:include href="week08.ptx"/>
-  <xi:include href="week09.ptx"/>
-  <xi:include href="week10.ptx"/>
-  <xi:include href="week11.ptx"/>
-  <conclusion>
-    <warning>
-      <p>
-	The instructor reserves the right to modify the schedule as needed.
-      </p>
-    </warning>
-  </conclusion>
+  <table xml:id="schedule-table">
+    <title>Weekly Schedule (the instructor reserves the right to modify the schedule as needed)</title>
+    <tabular width="100%" halign="left" valign="top" top="minor">
+      <col width="17%"/>
+      <col width="38%"/>
+      <col width="45%"/>
+      <row header="yes" bottom="medium">
+        <cell>Date</cell>
+        <cell>Topic</cell>
+        <cell>Reading</cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Mar 12</cell>
+        <cell><p>Introduction and Setup</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Mar 14</cell>
+        <cell><p>Terms and Types</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html">Theorem Proving in Lean, Ch. 2</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>1.1, <section-mark/>1.2</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Mar 17</cell>
+        <cell><p>Definitions, Variables, Sections, Namespaces</p></cell>
+        <cell><p><url href="https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html">Theorem Proving in Lean, Ch. 2</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Mar 19</cell>
+        <cell><p>Logic, Structured Proofs</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html">Theorem Proving in Lean, Ch. 3</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>4.1, <section-mark/>4.2</line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Mar 21</cell>
+        <cell><p>Classical Logic</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html">Theorem Proving in Lean, Ch. 3</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>4.1, <section-mark/>4.2</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Mar 24</cell>
+        <cell><p>Universal Quantifiers</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html">Theorem Proving in Lean, Ch. 4</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>4.3</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Mar 26</cell>
+        <cell><p>Existential Quantifiers</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html">Theorem Proving in Lean, Ch. 4</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>4.3</line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Mar 28</cell>
+        <cell><p>Tactics</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/tactics.html">Theorem Proving in Lean, Ch. 5</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>3.1 <ndash/> <section-mark/>3.8</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Mar 31</cell>
+        <cell><p>Basic Inductive Types</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html">Theorem Proving in Lean, Ch. 7</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>5.1 <ndash/> <section-mark/>5.4</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Apr 2</cell>
+        <cell><p>Constructing the Natural Numbers</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html">Theorem Proving in Lean, Ch. 7</url></line>
+          <line><url href="https://leanprover-community.github.io/mathematics_in_lean/C05_Elementary_Number_Theory.html#induction-and-recursion">Mathematics in Lean, <section-mark/>5.2</url></line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Apr 4</cell>
+        <cell><p>Lists</p></cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html">Theorem Proving in Lean, Ch. 7</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>5.1 <ndash/> <section-mark/>5.4</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Apr 7</cell>
+        <cell>
+          <line>Structures</line>
+          <line>Type Classes</line>
+        </cell>
+        <cell>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/structures_and_records.html">Theorem Proving in Lean, Ch. 9</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>5.5</line>
+          <line><url href="https://lean-lang.org/theorem_proving_in_lean4/type_classes.html">Theorem Proving in Lean, Ch. 10</url></line>
+          <line>Hitchhiker's Guide to Logical Verification, <section-mark/>5.6</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Apr 9</cell>
+        <cell><p>Sets</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C04_Sets_and_Functions.html#sets">Mathematics in Lean, <section-mark/>4.1</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Apr 11</cell>
+        <cell><p>Sets</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C04_Sets_and_Functions.html#sets">Mathematics in Lean, <section-mark/>4.1</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Apr 14</cell>
+        <cell><p>Set Functions</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C04_Sets_and_Functions.html#functions">Mathematics in Lean, <section-mark/>4.2</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Apr 16</cell>
+        <cell><p>Set Functions</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C04_Sets_and_Functions.html#functions">Mathematics in Lean, <section-mark/>4.2</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Apr 18</cell>
+        <cell><p>No Classes (University Closed for Easter)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Apr 21</cell>
+        <cell><p>No Classes (University Closed for Easter)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Apr 23</cell>
+        <cell><p><dataurl source="pdf/algebraic_structures.pdf">Algebraic Structures</dataurl></p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Apr 25</cell>
+        <cell><p>Algebraic Structures in Lean I (Operations and Monoids)</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C06_Structures.html#algebraic-structures">Mathematics in Lean, <section-mark/>6.2</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Apr 28</cell>
+        <cell><p>Class Cancelled (Jury Duty)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Apr 30</cell>
+        <cell><p>Algebraic Structures in Lean II (Groups)</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C06_Structures.html#algebraic-structures">Mathematics in Lean, <section-mark/>6.2</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, May 2</cell>
+        <cell><p>Final Project proposals</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, May 5</cell>
+        <cell><p>Algebraic Structures in Lean II (Rings and Fields)</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C06_Structures.html#algebraic-structures">Mathematics in Lean, <section-mark/>6.2</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, May 7</cell>
+        <cell><p>Morphisms (Monoids and Groups)</p></cell>
+        <cell>
+          <line><url href="https://leanprover-community.github.io/mathematics_in_lean/C08_Groups_and_Rings.html#monoids-and-their-morphisms">Mathematics in Lean, <section-mark/>8.1.1</url></line>
+          <line><url href="https://leanprover-community.github.io/mathematics_in_lean/C08_Groups_and_Rings.html#groups-and-their-morphisms">Mathematics in Lean, <section-mark/>8.1.2</url></line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, May 9</cell>
+        <cell><p>Morphisms (Rings)</p></cell>
+        <cell><p><url href="https://leanprover-community.github.io/mathematics_in_lean/C08_Groups_and_Rings.html#rings-their-units-morphisms-and-subrings">Mathematics in Lean, <section-mark/>8.2.1</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, May 12</cell>
+        <cell><p>Final Project Working Session</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, May 14</cell>
+        <cell><p>Final Project Working Session</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Fri, May 16</cell>
+        <cell><p>Final Project Working Session</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Mon, May 19</cell>
+        <cell><p>Final Project Presentation</p></cell>
+        <cell/>
+      </row>
+    </tabular>
+  </table>
 </section>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Per-course values. Each <custom ref="name"/> in the source is replaced by the matching <custom name="name"> below. -->
+<customizations>
+  <custom name="courseno">490</custom>
+  <custom name="sectionno">001</custom>
+  <custom name="term">Spring</custom>
+  <custom name="year">2025</custom>
+  <custom name="withdraw">Friday, May 2</custom>
+  <custom name="honorific"><abbr>Dr.</abbr></custom>
+  <custom name="firstname">Blake</custom>
+  <custom name="lastname">Farman</custom>
+  <custom name="department">Mathematics and Statistics</custom>
+  <custom name="institution">Louisiana Tech University</custom>
+  <custom name="phone">318.257.2951</custom>
+  <custom name="email">bfarman@latech.edu</custom>
+  <custom name="website"><url href="https://blakefarman.phd"/></custom>
+  <custom name="office">Nethken 235</custom>
+</customizations>

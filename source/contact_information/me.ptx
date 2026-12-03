@@ -4,23 +4,23 @@
     <dl>
       <li>
 	<title>Professor</title>
-	<p><abbr>Dr.</abbr> Blake Farman</p>
+	<p><custom ref="honorific"/> <custom ref="firstname"/> <custom ref="lastname"/></p>
       </li>
       <li>
 	<title>Phone Number</title> 
-	<p>318.257.2951</p>
+	<p><custom ref="phone"/></p>
       </li>
       <li>
 	<title>Email Address</title> 
-	<p> <email>bfarman@latech.edu</email></p>
+	<p> <email><custom ref="email"/></email></p>
       </li>
       <li>
 	<title>Website</title> 
-	<p> <url href="https://blakefarman.phd"/></p>
+	<p><custom ref="website"/></p>
       </li>
       <li>
 	<title>Office</title> 
-	<p>Nethken 235</p>
+	<p><custom ref="office"/></p>
       </li>
     </dl>
   </p>

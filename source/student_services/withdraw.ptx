@@ -1,6 +1,7 @@
-<subsection xml:id="S25-withdraw_deadline">
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="withdraw_deadline" label="withdraw_deadline">
   <title>Drop with a <q>W</q> date</title>
   <p>
-    The latest date a student may drop a course (or resign his/her entire schedule) with a <q>W</q> grade for Spring 2025 is Friday, May 2, 2025.
+    The latest date a student may drop a course (or resign their entire schedule) with a <q>W</q> grade for <custom ref="term"/> <custom ref="year"/> is <custom ref="withdraw"/>, <custom ref="year"/>.
   </p>
 </subsection>

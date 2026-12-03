@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="projects" label="projects">
+  <title>Projects</title>
+  <introduction>
+    <p>
+      Projects are a significant component of the course, giving students the opportunity to apply their knowledge to formalize and verify mathematical or computational concepts in Lean.
+      These projects will build problem-solving skills, encourage creativity, and allow students to explore the potential of interactive theorem proving.
+      Both the midterm and final projects will be evaluated based on technical accuracy, clarity of exposition, creativity, and teamwork.
+    </p>
+  </introduction>
+
+  <subsubsection xml:id="midterm_project" label="midterm_project">
+    <title>Midterm Project</title>
+    <p>
+      Students will work in small groups to formalize a specific problem or proof in Lean.
+      The midterm project will focus on a foundational topic, with structured guidance provided to ensure students develop proficiency in key skills.
+    </p>
+  </subsubsection>
+
+  <subsubsection xml:id="final_project" label="final_project">
+    <title>Final Project</title>
+    <p>
+      The final project will allow students to choose from a list of complex problems that align with their interests and demonstrates their mastery of course material.
+      Projects will require students to design and implement creative solutions, formalize their work in Lean, and present their work to the class.
+    </p>
+
+    <p component="graduate">
+      Graduate students will lead undergraduate teams for the projects, taking on additional responsibilities such as mentoring, coordinating efforts, and ensuring project milestones are met.
+    </p>
+  </subsubsection>
+</subsection>

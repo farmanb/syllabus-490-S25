@@ -6,12 +6,18 @@
     <!-- Depth for table of contents.  0 means no TOC -->
     <tableofcontents level="2" />
   </common>
-  
-  <!-- directories are relative to the main source PreTeXt file -->
-  <source>
-    <directories external="../assets" generated="../generated-assets"/>
-  </source>
 
+  <source customizations="course-vars.xml">
+    <!-- Version flags -->
+    <!-- graduate: Cross listed as a 5XXX or 6XXX course. -->
+    <!-- engagement: Course has an engagement/participation statement. -->
+    <!-- homework: Course has homework -->
+    <!-- quizzes: Course has quizzes -->
+    <!-- BARC: Course has university tutoring resources -->
+    <!-- mathclub: Course has club tutoring resources -->
+    <version include="engagement homework quizzes"/>
+  </source>
+  
   <latex print="no" sides="one" font-size="10" draft="no">
     <page right-alignment="flush" bottom-alignment="ragged">
       <geometry>margin={1in}</geometry>
@@ -19,6 +25,7 @@
   </latex>
 
   <html favicon="simple">
-    <css theme="denver" color-main="#003087"/> <!-- Tech blue main color -->
+    <brandlogo url="https://latech.edu" source="images/logo.png"/>
+    <css theme="boulder" primary-color="#0A3254" primary-color-dark="#69B3E7"/> <!-- Vintage Tech blue main color; Tech blue for dark mode -->
   </html>
 </publication>

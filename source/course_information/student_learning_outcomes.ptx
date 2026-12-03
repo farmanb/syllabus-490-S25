@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="student_learning_outcomes" xmlns:xi="http://www.w3.org/2001/XInclude">
+<subsection xml:id="student_learning_outcomes" label="student_learning_outcomes" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Student Learning Outcomes</title>
   <p>
     Mathematics students will see how formalizing arguments in Lean can reveal hidden assumptions, refine logical thinking, and spark fresh insights, even for well<ndash/>known theorems.

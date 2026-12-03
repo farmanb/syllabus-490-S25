@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE article [
-  <!ENTITY % coursevars SYSTEM "../course-vars.ent">
-  %coursevars;
-]>
-<subsection xml:id="email_etiquette">
+<subsection xml:id="email_etiquette" label="email_etiquette">
   <title>Email Etiquette</title>
   <p>
     When you send an email, your message should contain the following information
@@ -11,7 +7,7 @@
       <li>
 	<title>Subject</title>
 	<p>
-	  A few words that describe the content of your email along with the course identifier (Math &courseno; <ndash/> &sectionno;)
+	  A few words that describe the content of your email along with the course identifier (Math <custom ref="courseno"/> <ndash/> <custom ref="sectionno"/>)
 	</p>
       </li>
       <li>
@@ -22,7 +18,7 @@
 	    <li>
 	      <p>
 		If the person you are addressing holds a doctorate (<eg/> a <abbr>PhD</abbr>), then you should address the recipient as <abbr>Dr.</abbr> X, never
-		<abbr>Mr.</abbr> X, <abbr>Ms.</abbr> X, or <abbr>Mrs.</abbr>. X.
+		<abbr>Mr.</abbr> X, <abbr>Ms.</abbr> X, or <abbr>Mrs.</abbr> X.
 	      </p>
 	    </li>
 	    <li>
@@ -42,19 +38,19 @@
       <li>
 	<title>Signature</title>
 	<p>
-	  A simple closing (e.g. <q>Sincerely,</q> <q>Thank you,</q> <q>Best regards,</q> <etc/>) followed by your first and last name.
+	  A simple closing (<eg/> <q>Sincerely,</q> <q>Thank you,</q> <q>Best regards,</q> <etc/>) followed by your first and last name.
 	</p>
       </li>
     </dl>
     For your convenience, included below is an example email.
   </p>
-  <assemblage>
+  <assemblage xml:id="sample_email">
     <title>Sample Email</title>
     <p>
-      Subject: Meeting - Math &courseno; <ndash/> &sectionno;
+      Subject: Meeting - Math <custom ref="courseno"/> <ndash/> <custom ref="sectionno"/>
     </p>
 
-    <p>Dear <abbr>Dr.</abbr> Farman,</p>
+    <p>Dear <custom ref="honorific"/> <custom ref="lastname"/>,</p>
 
     <p>
       I am having trouble with this week's homework.

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="academic_honor_code">
+<subsection xml:id="academic_honor_code" label="academic_honor_code">
   <title>Academic Honor Code</title>
   <p>
-    In accordance with the <url href="https://catalog.latech.edu/content.php?catoid=20&amp;navoid=875#academic-honor-code">Academic Honor Code</url>, students pledge the following:
+    In accordance with the <url href="https://www.latech.edu/documents/provost/academic-honor-code.pdf">Academic Honor Code</url>, students pledge the following:
   </p>
 
   <blockquote>
@@ -13,6 +13,6 @@
   
   <p>
     Any suspected case of academic dishonesty will be reported.
-    If it is determined that academic misconduct has occurred, the student <alert>will receive a grade of F for the course</alert> and may be dismised from the University.
+    If it is determined that academic misconduct has occurred, the student <alert>will receive a grade of F for the course</alert> and may be dismissed from the University.
   </p>
 </subsection>
